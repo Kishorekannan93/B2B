@@ -232,9 +232,7 @@ This project helped me improve my understanding of:
 
 📧 **kishorekannan934@gmail.com**
 
-🌐 Portfolio *(Add your portfolio link)*
 
-💼 LinkedIn *(Add your LinkedIn URL)*
 
 🐙 GitHub
 
